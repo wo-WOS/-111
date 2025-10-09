@@ -1,76 +1,88 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-CN">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Simple Web Project</title>
-    <link rel="stylesheet" href="css/style.css">
+    <title>我的简单网页</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+        
+        .header {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 1rem;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: white;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        .button {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #007bff;
+            color: white;
+            text-decoration: none;
+            border-radius: 3px;
+            border: none;
+            cursor: pointer;
+        }
+        
+        .button:hover {
+            background-color: #0056b3;
+        }
+        
+        .footer {
+            text-align: center;
+            padding: 10px;
+            background-color: #333;
+            color: white;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+    </style>
 </head>
 <body>
-    <header>
-        <nav>
-            <div class="logo">SimpleWeb</div>
-            <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#features">Features</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-            <div class="hamburger">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
-        </nav>
-    </header>
-
-    <main>
-        <section id="home" class="hero">
-            <div class="container">
-                <h1>Welcome to Our Simple Web Project</h1>
-                <p>A modern, responsive website built with HTML, CSS, and JavaScript.</p>
-                <button class="cta-button">Get Started</button>
-            </div>
-        </section>
-
-        <section id="features" class="features">
-            <div class="container">
-                <h2>Features</h2>
-                <div class="features-grid">
-                    <div class="feature-card">
-                        <h3>Responsive Design</h3>
-                        <p>Looks great on all devices from mobile to desktop.</p>
-                    </div>
-                    <div class="feature-card">
-                        <h3>Fast Loading</h3>
-                        <p>Optimized for performance and speed.</p>
-                    </div>
-                    <div class="feature-card">
-                        <h3>Clean Code</h3>
-                        <p>Well-structured and maintainable code.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="contact" class="contact">
-            <div class="container">
-                <h2>Contact Us</h2>
-                <form id="contact-form">
-                    <input type="text" placeholder="Your Name" required>
-                    <input type="email" placeholder="Your Email" required>
-                    <textarea placeholder="Your Message" required></textarea>
-                    <button type="submit">Send Message</button>
-                </form>
-            </div>
-        </section>
-    </main>
-
-    <footer>
-        <div class="container">
-            <p>&copy; 2025 Simple Web Project. All rights reserved.</p>
-        </div>
-    </footer>
-
-    <script src="js/script.js"></script>
+    <div class="header">
+        <h1>欢迎来到我的简单网页</h1>
+    </div>
+    
+    <div class="container">
+        <h2>关于这个项目</h2>
+        <p>这是一个使用HTML和CSS构建的简单网页。它包含了基本的布局、样式和一些交互元素。</p>
+        
+        <h3>功能特点</h3>
+        <ul>
+            <li>响应式设计</li>
+            <li>简洁的布局</li>
+            <li>基本的CSS样式</li>
+            <li>交互按钮</li>
+        </ul>
+        
+        <button class="button" onclick="showMessage()">点击我</button>
+        <p id="message"></p>
+    </div>
+    
+    <div class="footer">
+        <p>&copy; 2024 我的简单网页. 版权所有.</p>
+    </div>
+    
+    <script>
+        function showMessage() {
+            document.getElementById('message').innerHTML = '你点击了按钮！这是JavaScript的功能。';
+        }
+    </script>
 </body>
 </html>
